@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-md bg-white py-2 py-md-3">
+        <div class="container">
+
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+                <div
+                    class="nav-logo d-flex justify-content-center align-items-center flex-shrink-0 rounded-circle text-white fs-4 shadow">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+                <div>
+                    <h1 class="nav-title fs-3 fw-bold m-0">What's For Dinner</h1>
+                    <p class="nav-text m-0">Your daily meal inspiration</p>
+                </div>
+            </div>
+
+            <button class="navbar-toggler nav-icon border-0 p-2 fs-3" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav align-items-md-center gap-3 gap-md-4 ms-auto pt-3 pt-md-0">
+                    <li>
+                        <button type="button"
+                            class="nav-icon d-flex align-items-center gap-3 border-0 bg-transparent p-0"
+                            aria-label="Saved Recipes">
+                            <i class="fa-solid fa-bookmark fs-4"></i>
+                            <span class="d-md-none">Saved Recipes</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button"
+                            class="nav-icon d-flex align-items-center gap-3 border-0 bg-transparent p-0"
+                            aria-label="Recent">
+                            <i class="fa-solid fa-clock-rotate-left fs-4"></i>
+                            <span class="d-md-none">Recent</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button"
+                            class="nav-icon d-flex align-items-center gap-3 border-0 bg-transparent p-0"
+                            aria-label="Settings">
+                            <i class="fa-solid fa-gear fs-4"></i>
+                            <span class="d-md-none">Settings</span>
+                        </button>
+                    </li>
+                    <li>
+                        <button type="button"
+                            class="nav-icon d-flex align-items-center gap-3 border-0 bg-transparent p-0"
+                            aria-label="Profile">
+                            <img src="./imgs/Logo3.png" alt="" class="nav-img rounded-circle object-fit-cover">
+                            <span class="d-md-none">Profile</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="meal py-3 py-lg-4">
+        <div class="container">
+            <div class="row g-0 bg-white rounded-4 overflow-hidden shadow-lg">
+
+                <!-- Image -->
+                <div class="meal-media col-lg-5 position-relative">
+                    <img id="mealImage" src="./imgs/TheGreenCurry.jpg" alt="Thai Green Curry"
+                        class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+
+                    <div
+                        class="position-absolute top-0 start-0 m-3 m-md-4 d-flex align-items-center gap-2 bg-white rounded-pill px-3 py-2 shadow-sm">
+                        <i class="fa-solid fa-star text-warning"></i>
+                        <span id="mealRating" class="fw-bold">4.7</span>
+                        <small id="mealReviews" class="meal-gray">(312 reviews)</small>
+                    </div>
+
+                    <div
+                        class="position-absolute bottom-0 start-0 end-0 m-3 m-md-4 py-3 py-md-4 bg-white rounded-4 shadow">
+                        <div class="row row-cols-3 g-0 text-center">
+                            <div>
+                                <i class="meal-main fa-solid fa-clock fs-3"></i>
+                                <small class="meal-gray d-block">Prep Time</small>
+                                <strong id="mealPrepTime" class="meal-dark">15 min</strong>
+                            </div>
+                            <div>
+                                <i class="meal-red fa-solid fa-fire-burner fs-3"></i>
+                                <small class="meal-gray d-block">Cook Time</small>
+                                <strong id="mealCookTime" class="meal-dark">25 min</strong>
+                            </div>
+                            <div>
+                                <i class="meal-blue fa-solid fa-users fs-3"></i>
+                                <small class="meal-gray d-block">Servings</small>
+                                <strong id="mealServings" class="meal-dark">4 people</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Details -->
+                <div id="mealBody" class="meal-body col-lg-7 p-3 p-md-5">
+
+                    <div class="d-flex justify-content-between align-items-center gap-3">
+                        <div>
+                            <span id="mealLevel"
+                                class="meal-green meal-tint badge rounded-pill px-3 py-2 me-2">Intermediate</span>
+                            <span id="mealCuisine" class="meal-blue meal-tint badge rounded-pill px-3 py-2">Asian</span>
+                            <h2 id="mealName" class="meal-dark fs-1 fw-bold mt-3 mb-0">Thai Green Curry</h2>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button type="button" class="meal-main meal-btn border-0 rounded-3" aria-label="Save">
+                                <i class="fa-solid fa-bookmark"></i>
+                            </button>
+                            <button type="button" class="meal-main meal-btn border-0 rounded-3" aria-label="Share">
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <p id="mealDescription" class="meal-gray fs-5 mt-2 mb-4">Vibrant and aromatic curry with vegetables
+                        and coconut milk</p>
+
+
+                    <div id="mealAlert"
+                        class="meal-alert d-flex align-items-center gap-3 rounded-3 p-3 p-md-4 mb-4 d-none"
+                        role="alert">
+                        <i class="meal-red fa-solid fa-triangle-exclamation fs-3"></i>
+                        <div>
+                            <h3 class="fs-5 fw-semibold mb-1">Extended Preparation Time</h3>
+                            <p class="m-0">This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                        </div>
+                    </div>
+
+                    <div class="border-bottom pb-3 mb-4">
+                        <ul class="meal-tabs nav nav-underline nav-fill flex-nowrap" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button id="ingredientsTab" type="button"
+                                    class="meal-tab nav-link active d-flex flex-column flex-sm-row align-items-center justify-content-center w-100 px-0 px-sm-2 text-nowrap"
+                                    data-bs-toggle="tab" data-bs-target="#ingredients" role="tab">
+                                    <i class="fa-solid fa-list-check me-1"></i> Ingredients
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button type="button"
+                                    class="meal-tab nav-link d-flex flex-column flex-sm-row align-items-center justify-content-center w-100 px-0 px-sm-2 text-nowrap"
+                                    data-bs-toggle="tab" data-bs-target="#instructions" role="tab">
+                                    <i class="fa-solid fa-book-open me-1"></i> Instructions
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button type="button"
+                                    class="meal-tab nav-link d-flex flex-column flex-sm-row align-items-center justify-content-center w-100 px-0 px-sm-2 text-nowrap"
+                                    data-bs-toggle="tab" data-bs-target="#nutrition" role="tab">
+                                    <i class="fa-solid fa-chart-pie me-1"></i> Nutrition
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button type="button"
+                                    class="meal-tab nav-link d-flex flex-column flex-sm-row align-items-center justify-content-center w-100 px-0 px-sm-2 text-nowrap"
+                                    data-bs-toggle="tab" data-bs-target="#tips" role="tab">
+                                    <i class="fa-solid fa-lightbulb me-1"></i> Chef's Tips
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-content">
+
+                        <div class="meal-pane meal-cream tab-pane show active rounded-4 p-3 p-md-4" id="ingredients"
+                            role="tabpanel">
+                            <ol id="ingredientsList" class="meal-list list-unstyled d-grid gap-3 m-0">
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">1</span>2 tablespoons
+                                    green curry paste</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">2</span>400ml coconut
+                                    milk</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">3</span>300g chicken
+                                    breast, sliced</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">4</span>1 red bell
+                                    pepper, sliced</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">5</span>100g green
+                                    beans</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">6</span>1 eggplant,
+                                    cubed</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">7</span>2 tablespoons
+                                    fish sauce</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">8</span>1 tablespoon
+                                    palm sugar</li>
+                                <li class="d-flex align-items-center gap-3"><span class="meal-num">9</span>Fresh Thai
+                                    basil leaves</li>
+                            </ol>
+                        </div>
+
+                        <div class="meal-pane tab-pane" id="instructions" role="tabpanel">
+                            <ol id="instructionsList" class="meal-list list-unstyled d-grid gap-4 m-0">
+                                <li class="d-flex gap-3"><span class="meal-step">1</span>
+                                    <p class="m-0 pt-2">Heat a large pot or wok over medium heat. Add curry paste and
+                                        cook for 1 minute until fragrant.</p>
+                                </li>
+                                <li class="d-flex gap-3"><span class="meal-step">2</span>
+                                    <p class="m-0 pt-2">Add half the coconut milk and stir to combine with the curry
+                                        paste.</p>
+                                </li>
+                                <li class="d-flex gap-3"><span class="meal-step">3</span>
+                                    <p class="m-0 pt-2">Add sliced chicken and cook until no longer pink, about 5
+                                        minutes.</p>
+                                </li>
+                                <li class="d-flex gap-3"><span class="meal-step">4</span>
+                                    <p class="m-0 pt-2">Add remaining coconut milk, vegetables, fish sauce, and palm
+                                        sugar.</p>
+                                </li>
+                                <li class="d-flex gap-3"><span class="meal-step">5</span>
+                                    <p class="m-0 pt-2">Simmer for 15-20 minutes until vegetables are tender and sauce
+                                        has thickened.</p>
+                                </li>
+                                <li class="d-flex gap-3"><span class="meal-step">6</span>
+                                    <p class="m-0 pt-2">Stir in fresh Thai basil leaves. Serve hot with jasmine rice.
+                                    </p>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <div class="meal-pane tab-pane px-2" id="nutrition" role="tabpanel">
+                            <div class="row row-cols-1 row-cols-sm-2 g-3">
+                                <div>
+                                    <div class="d-flex align-items-center gap-3 bg-light rounded-4 p-3">
+                                        <span class="meal-main meal-tint meal-icon rounded-3"><i
+                                                class="fa-solid fa-fire"></i></span>
+                                        <span class="meal-gray">Calories</span>
+                                        <strong id="nutritionCalories" class="meal-dark fs-5 ms-auto">420 kcal</strong>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="d-flex align-items-center gap-3 bg-light rounded-4 p-3">
+                                        <span class="meal-blue meal-tint meal-icon rounded-3"><i
+                                                class="fa-solid fa-dumbbell"></i></span>
+                                        <span class="meal-gray">Protein</span>
+                                        <strong id="nutritionProtein" class="meal-dark fs-5 ms-auto">26g</strong>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="d-flex align-items-center gap-3 bg-light rounded-4 p-3">
+                                        <span class="meal-gold meal-tint meal-icon rounded-3"><i
+                                                class="fa-solid fa-wheat-awn"></i></span>
+                                        <span class="meal-gray">Carbohydrates</span>
+                                        <strong id="nutritionCarbs" class="meal-dark fs-5 ms-auto">22g</strong>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="d-flex align-items-center gap-3 bg-light rounded-4 p-3">
+                                        <span class="meal-red meal-tint meal-icon rounded-3"><i
+                                                class="fa-solid fa-droplet"></i></span>
+                                        <span class="meal-gray">Fat</span>
+                                        <strong id="nutritionFat" class="meal-dark fs-5 ms-auto">26g</strong>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="d-flex align-items-center gap-3 bg-light rounded-4 p-3">
+                                        <span class="meal-green meal-tint meal-icon rounded-3"><i
+                                                class="fa-solid fa-seedling"></i></span>
+                                        <span class="meal-gray">Fiber</span>
+                                        <strong id="nutritionFiber" class="meal-dark fs-5 ms-auto">5g</strong>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="d-flex align-items-center gap-3 bg-light rounded-4 p-3">
+                                        <span class="meal-pink meal-tint meal-icon rounded-3"><i
+                                                class="fa-solid fa-cube"></i></span>
+                                        <span class="meal-gray">Sodium</span>
+                                        <strong id="nutritionSodium" class="meal-dark fs-5 ms-auto">890mg</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="meal-pane tab-pane" id="tips" role="tabpanel">
+                            <ul id="tipsList" class="meal-list list-unstyled d-grid gap-3 m-0">
+                                <li class="meal-tip meal-cream d-flex align-items-center gap-3 rounded-4 p-4"><i
+                                        class="fa-solid fa-circle-check fs-4"></i>Adjust spice level by using more or
+                                    less curry paste</li>
+                                <li class="meal-tip meal-cream d-flex align-items-center gap-3 rounded-4 p-4"><i
+                                        class="fa-solid fa-circle-check fs-4"></i>Add vegetables in stages based on
+                                    cooking time needed</li>
+                                <li class="meal-tip meal-cream d-flex align-items-center gap-3 rounded-4 p-4"><i
+                                        class="fa-solid fa-circle-check fs-4"></i>Fresh Thai basil is essential for
+                                    authentic flavor</li>
+                                <li class="meal-tip meal-cream d-flex align-items-center gap-3 rounded-4 p-4"><i
+                                        class="fa-solid fa-circle-check fs-4"></i>Use full-fat coconut milk for richest,
+                                    creamiest sauce</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <div class="border-top mt-4 pt-4">
+                        <button onclick="displayMeal(getRandomMeal())" id="nextMealButton" type="button"
+                            class="meal-next d-inline-flex align-items-center gap-2 border-0 rounded-3 px-4 py-3 text-white fw-semibold shadow">
+                            <i class="fa-solid fa-rotate"></i> Try Another Recipe
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
